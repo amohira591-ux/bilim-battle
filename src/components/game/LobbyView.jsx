@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import { Copy, Rocket, Share2, Users, X } from 'lucide-react';
 import { cn } from '@/lib/cn';
 import { MODES, TEAMS } from '@/lib/constants';
+import { joinLink } from '@/lib/links';
 import { Button } from '@/components/ui/Button';
 import { useToast } from '@/components/ui/Toast';
 import { Avatar } from './Avatar';
@@ -14,7 +15,9 @@ export function LobbyView({ state, me, isHost, act }) {
   const players = state.players.filter((p) => !p.left);
   const isTeam = state.mode === 'team';
   const teamsReady = !isTeam || new Set(players.map((p) => p.team)).size >= 2;
-  const link = () => `${location.origin}/play?pin=${state.pin}`;
+  const isDuel = state.maxPlayers === 2;
+  const waitingRival = isDuel && players.length === 1;
+  const link = () => joinLink(state.pin);
   const copy = async () => {
     try { await navigator.clipboard.writeText(link()); toast.success('Havola nusxalandi'); } catch { toast.error("Nusxalab bo'lmadi. PIN'ni qo'lda yuboring."); }
   };
@@ -67,7 +70,7 @@ export function LobbyView({ state, me, isHost, act }) {
 
       <div className="sticky bottom-0 mt-auto pt-8 pb-3 text-center">
         {isHost
-          ? <Button variant="accent" size="lg" icon={Rocket} loading={starting} disabled={players.length === 0 || !teamsReady} onClick={start} className="w-full sm:w-auto sm:min-w-80">{!teamsReady && players.length > 0 ? "Ikki jamoada ham o'yinchi kerak" : 'Jangni boshlash'}</Button>
+          ? <Button variant="accent" size="lg" icon={Rocket} loading={starting} disabled={players.length === 0 || !teamsReady || waitingRival} onClick={start} className="w-full sm:w-auto sm:min-w-80">{waitingRival ? 'Raqib kutilmoqda…' : !teamsReady && players.length > 0 ? "Ikki jamoada ham o'yinchi kerak" : 'Jangni boshlash'}</Button>
           : <p className="text-lg font-bold">Boshlovchi jangni boshlashini kutyapmiz…</p>}
       </div>
     </div>

@@ -77,3 +77,12 @@ npm run test:game
 `test:game` plays real games over HTTP and Realtime, so it needs a running server and writes rooms to the database. It refuses to run against a non-local Supabase unless `ALLOW_REMOTE=1` is set. For a local Supabase (Docker required): `npx supabase start`.
 
 To exercise AI generation without a key, run `node tests/integration/gemini-mock.mjs` and set `GOOGLE_GEMINI_BASE_URL=http://127.0.0.1:4599` with any `GEMINI_API_KEY`.
+
+## Statik sayt (GitHub Pages)
+
+`web/` — serversiz ishlaydigan variant: xuddi shu komponentlar, o'yin serveri esa Supabase Edge Function (`supabase/functions/game`).
+
+- Yig'ish: `npm run build:web` → `web/dist` (tayyor sayt `gh-pages` shoxida turadi).
+- Supabase manzili va ochiq kaliti: `web/src/config.js`.
+- Edge Function'ni joylash: `supabase functions deploy game --no-verify-jwt` (o'yinchi va boshlovchini funksiya o'zi token orqali tekshiradi).
+- Bu variantda admin panel, hisob ochish va AI savol yaratish yo'q; ular Next.js variantida.

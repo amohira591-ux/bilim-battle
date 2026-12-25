@@ -18,7 +18,7 @@ import { AvatarPicker } from './AvatarPicker';
 
 const MODE_ICONS = { classic: Swords, speed: Gauge, team: Users, solo: Target };
 
-export function HostSetup({ challenges, defaults, profile, initialId }) {
+export function HostSetup({ challenges, defaults, profile, initialId, initialMode = 'classic' }) {
   const router = useRouter();
   const [picking, setPicking] = useState(false);
   const [error, setError] = useState('');
@@ -26,8 +26,8 @@ export function HostSetup({ challenges, defaults, profile, initialId }) {
     resolver: zodResolver(createRoomSchema),
     defaultValues: {
       challengeId: challenges.find((c) => c.id === initialId)?.id ?? challenges[0]?.id,
-      mode: 'classic', visibility: 'private', maxPlayers: defaults.maxPlayers, questionTime: defaults.questionTime, questionCount: 10, teamCount: 2,
-      randomQuestions: true, randomAnswers: true, player: null,
+      mode: initialMode, visibility: 'private', maxPlayers: defaults.maxPlayers, questionTime: defaults.questionTime, questionCount: 10, teamCount: 2,
+      randomQuestions: true, randomAnswers: true, player: initialMode === 'solo' ? { nickname: '', avatar: 'tulki' } : null,
     },
   });
   const v = useWatch({ control });

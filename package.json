@@ -12,7 +12,8 @@
     "seed:sql": "node supabase/seed/build-sql.mjs",
     "admin:create": "node --env-file-if-exists=.env.local supabase/seed/create-admin.mjs",
     "test": "node --test tests/unit/*.test.mjs",
-    "test:game": "node --env-file-if-exists=.env.local tests/integration/multiplayer.mjs"
+    "test:game": "node --env-file-if-exists=.env.local tests/integration/multiplayer.mjs",
+    "build:web": "vite build --config web/vite.config.mjs"
   },
   "engines": {
     "node": ">=20.9"
@@ -34,8 +35,10 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
+    "@vitejs/plugin-react": "^6.4.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
-    "tailwindcss": "^4.3.5"
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
   }
 }
