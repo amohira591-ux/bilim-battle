@@ -1,0 +1,17 @@
+export default [
+  ["«AI» qisqartmasi inglizchada nimani anglatadi?", "Artificial Intelligence", "Automatic Internet", "Advanced Information", "Applied Interface", "Artificial Intelligence — sun'iy intellekt degani.", "easy"],
+  ["Kompyuterning «miyasi» deb qaysi qurilma ataladi?", "Protsessor", "Monitor", "Klaviatura", "Quvvat bloki", "Protsessor (CPU) buyruqlarni bajaradi va hisob-kitoblarni amalga oshiradi.", "easy"],
+  ["Bir baytda necha bit bor?", "8", "4", "16", "10", "Zamonaviy kompyuterlarda bir bayt 8 bitga teng.", "easy"],
+  ["«Mashinani o'qitish» (machine learning) nima?", "Tizimning ma'lumotlardan qonuniyat o'rganishi", "Robotlarni zavodda yig'ish", "Kompyuterni tezroq yoqish usuli", "Internet tezligini o'lchash", "Mashinani o'qitishda dastur qoidalarni misollar asosida o'zi topadi.", "easy"],
+  ["Sun'iy neyron tarmoqlar nimadan ilhomlanib yaratilgan?", "Inson miyasidagi neyronlardan", "O'rgimchak to'ridan", "Shahar yo'llaridan", "Quyosh tizimidan", "Neyron tarmoqlar biologik neyronlar ishining soddalashtirilgan modelidir.", "medium"],
+  ["1997-yilda Garri Kasparovni mag'lub etgan shaxmat kompyuteri qaysi?", "Deep Blue", "AlphaGo", "Watson", "Stockfish", "IBM kompaniyasining Deep Blue kompyuteri jahon chempionini olti partiyali uchrashuvda yengan.", "medium"],
+  ["Mashina insondek fikrlashini tekshiruvchi mashhur testni kim taklif qilgan?", "Alan Turing", "Bill Geyts", "Stiv Jobs", "Nikola Tesla", "Turing testi 1950-yilda taklif qilingan.", "medium"],
+  ["Butunjahon o'rgimchak to'ri (WWW) ixtirochisi kim?", "Tim Berners-Li", "Mark Sukerberg", "Larri Peyj", "Linus Torvalds", "Tim Berners-Li 1989-yilda CERN tashkilotida WWW g'oyasini taklif qilgan.", "medium"],
+  ["ChatGPT qaysi kompaniya tomonidan yaratilgan?", "OpenAI", "Google", "Apple", "Amazon", "OpenAI ChatGPT'ni 2022-yil noyabrda ommaga taqdim etgan.", "easy"],
+  ["«Gemini» sun'iy intellekt modellari qaysi kompaniyaga tegishli?", "Google", "Microsoft", "Samsung", "Intel", "Gemini modellari Google DeepMind tomonidan ishlab chiqilgan.", "easy"],
+  ["GPU dastlab asosan nima uchun yaratilgan?", "Grafikani qayta ishlash", "Ovoz yozish", "Batareyani quvvatlash", "Internetga ulanish", "GPU ko'plab parallel hisoblarni bajara olgani uchun hozir AI modellarini o'qitishda ham ishlatiladi.", "medium"],
+  ["AI modelining ishonch bilan noto'g'ri ma'lumot to'qib chiqarishi nima deb ataladi?", "Gallyutsinatsiya", "Kompilyatsiya", "Fragmentatsiya", "Sinxronlash", "Shu sababli AI javoblarini ishonchli manbalar bilan tekshirish muhim.", "medium"],
+  ["2016-yilda Li Sedolni yenggan AlphaGo dasturi qaysi o'yinni o'ynagan?", "Go", "Shaxmat", "Poker", "Shashka", "AlphaGo DeepMind tomonidan yaratilgan bo'lib, Li Sedolni 4:1 hisobida yenggan.", "hard"],
+  ["ChatGPT nomidagi «T» harfi nimani anglatadi?", "Transformer", "Technology", "Training", "Text", "GPT — Generative Pre-trained Transformer. Transformer arxitekturasi 2017-yilda taklif qilingan.", "hard"],
+  ["Modelning o'quv ma'lumotlarini yodlab olib, yangi ma'lumotda yomon ishlashi nima deyiladi?", "Overfitting", "Debugging", "Caching", "Rendering", "Overfitting (haddan ortiq moslashish) model umumlashtira olmaganini bildiradi.", "hard"],
+];

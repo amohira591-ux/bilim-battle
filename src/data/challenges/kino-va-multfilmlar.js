@@ -1,0 +1,17 @@
+export default [
+  ["«Muzlik yuragi» (Frozen) multfilmidagi muz sehriga ega malika kim?", "Elza", "Anna", "Moana", "Aurora", "Elza Arendell qirolichasi bo'lib, qor va muzni boshqaradi.", "easy"],
+  ["«Qirol sher» multfilmining bosh qahramoni kim?", "Simba", "Skar", "Timon", "Baloo", "Simba — qirol Mufasaning o'g'li.", "easy"],
+  ["Nemoni izlash haqidagi multfilmda Nemo qanday baliq?", "Masxaraboz baliq", "Oltin baliq", "Akula", "Laqqa baliq", "Nemo — masxaraboz baliq (clownfish), otasi Marlin uni butun okean bo'ylab izlaydi.", "easy"],
+  ["Mikki Maus qaysi studiyaning ramzi?", "Disney", "Pixar", "DreamWorks", "Warner Bros.", "Mikki Maus 1928-yilda «Steamboat Willie» multfilmi bilan mashhur bo'lgan.", "easy"],
+  ["«Titanik» (1997) filmining rejissyori kim?", "Jeyms Kemeron", "Stiven Spilberg", "Kristofer Nolan", "Ridli Skott", "«Titanik» 11 ta «Oskar» mukofotini qo'lga kiritgan.", "medium"],
+  ["«Garri Potter» filmlarida sehrgarlik maktabi qanday nomlanadi?", "Xogvarts", "Narniya", "Mordor", "Gondor", "Xogvartsda to'rtta fakultet bor: Griffindor, Slizerin, Ravenklo va Haflpaf.", "easy"],
+  ["«Shum bola» filmi qaysi yozuvchining asari asosida yaratilgan?", "G'afur G'ulom", "Abdulla Qodiriy", "Cho'lpon", "O'tkir Hoshimov", "G'afur G'ulomning «Shum bola» qissasi 1977-yilda ekranlashtirilgan.", "medium"],
+  ["«O'tkan kunlar» filmining bosh qahramoni — Kumushning sevgilisi kim?", "Otabek", "Anvar", "Homid", "Hasanali", "Film Abdulla Qodiriyning shu nomdagi romani asosida suratga olingan.", "medium"],
+  ["«Mahallada duv-duv gap» filmi qaysi yilda suratga olingan?", "1960-yil", "1945-yil", "1975-yil", "1985-yil", "Shuhrat Abbosovning ushbu komediyasi o'zbek kinosi durdonalaridan biridir.", "hard"],
+  ["To'liq kompyuter grafikasida yaratilgan birinchi to'liq metrajli multfilm qaysi?", "O'yinchoqlar tarixi", "Shrek", "Qirol sher", "Muzlik davri", "Pixar studiyasining «Toy Story» filmi 1995-yilda chiqqan.", "medium"],
+  ["«Yulduzli urushlar» filmida Lyuk Skayuokerning otasi kim?", "Dart Veyder", "Obi-Van Kenobi", "Xan Solo", "Yoda", "Bu sir «Imperiya zarbasi» (1980) filmida ochilgan.", "medium"],
+  ["Shrek do'stining, gapiradigan hayvonning turi qanday?", "Eshak", "Ot", "Tulki", "Echki", "Eshak Shrekning eng sodiq hamrohi hisoblanadi.", "easy"],
+  ["«Oskar» mukofoti qaysi davlatda topshiriladi?", "AQSH", "Fransiya", "Buyuk Britaniya", "Italiya", "«Oskar» Los-Anjelesda Amerika kinoakademiyasi tomonidan topshiriladi.", "easy"],
+  ["«Ruhlar olamida» (Spirited Away) animesining rejissyori kim?", "Xayao Miyadzaki", "Makoto Sinkay", "Akira Kurosava", "Satosi Kon", "Film 2003-yilda eng yaxshi multfilm uchun «Oskar» olgan.", "hard"],
+  ["Tom va Jerri juftligida Jerri kim?", "Sichqon", "Mushuk", "It", "Quyon", "Tom — mushuk, Jerri esa ziyrak sichqon.", "easy"],
+];

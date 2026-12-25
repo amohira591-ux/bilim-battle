@@ -1,0 +1,17 @@
+export default [
+  ["Maydoni bo'yicha dunyodagi eng katta davlat qaysi?", "Rossiya", "Kanada", "Xitoy", "AQSH", "Rossiyaning maydoni 17 million kvadrat kilometrdan ortiq.", "easy"],
+  ["Dunyodagi eng baland tog' cho'qqisi qaysi?", "Everest", "K2", "Kilimanjaro", "Elbrus", "Everest (Jomolungma) dengiz sathidan taxminan 8849 metr baland.", "easy"],
+  ["Eng katta okean qaysi?", "Tinch okeani", "Atlantika okeani", "Hind okeani", "Shimoliy Muz okeani", "Tinch okeani Yer yuzasining qariyb uchdan bir qismini egallaydi.", "easy"],
+  ["Yaponiyaning poytaxti qaysi shahar?", "Tokio", "Osaka", "Kioto", "Seul", "Tokio dunyodagi eng yirik shahar aglomeratsiyalaridan biridir.", "easy"],
+  ["Avstraliyaning poytaxti qaysi shahar?", "Kanberra", "Sidney", "Melburn", "Pert", "Kanberra Sidney va Melburn o'rtasidagi murosa sifatida poytaxt etib tanlangan.", "medium"],
+  ["Kanadaning poytaxti qaysi?", "Ottava", "Toronto", "Vankuver", "Monreal", "Ottava Ontario provinsiyasida joylashgan.", "medium"],
+  ["Sahroi Kabir qaysi qit'ada joylashgan?", "Afrika", "Osiyo", "Avstraliya", "Janubiy Amerika", "Sahroi Kabir — dunyodagi eng katta issiq cho'l.", "easy"],
+  ["Dunyodagi eng chuqur ko'l qaysi?", "Baykal", "Kaspiy", "Viktoriya", "Tanganika", "Baykalning eng chuqur joyi 1642 metrga yetadi.", "medium"],
+  ["Dengizga chiqish uchun kamida ikki davlatni kesib o'tish kerak bo'lgan davlat qaysi?", "O'zbekiston", "Qozog'iston", "Mongoliya", "Afg'oniston", "Dunyoda bunday davlat ikkita: O'zbekiston va Lixtenshteyn.", "hard"],
+  ["Suvi eng ko'p daryo qaysi?", "Amazonka", "Nil", "Yanszi", "Missisipi", "Amazonka okeanga boshqa har qanday daryodan ko'proq suv quyadi.", "medium"],
+  ["Maydoni bo'yicha eng kichik davlat qaysi?", "Vatikan", "Monako", "San-Marino", "Malta", "Vatikan maydoni atigi 0,44 kvadrat kilometr.", "easy"],
+  ["Yevropa va Osiyoni ajratib turuvchi bo'g'oz qaysi?", "Bosfor", "Gibraltar", "Bering", "Malakka", "Bosfor bo'g'ozi Istanbul shahri orqali o'tadi.", "medium"],
+  ["Machu-Pikchu qadimiy shahri qaysi davlatda joylashgan?", "Peru", "Meksika", "Chili", "Boliviya", "Machu-Pikchu XV asrda inklar tomonidan And tog'larida qurilgan.", "medium"],
+  ["Dunyodagi eng katta orol qaysi?", "Grenlandiya", "Madagaskar", "Yangi Gvineya", "Borneo", "Grenlandiya maydoni 2 million kvadrat kilometrdan ortiq.", "medium"],
+  ["Okeandagi eng chuqur joy — Mariana cho'kmasi qaysi okeanda?", "Tinch okeani", "Atlantika okeani", "Hind okeani", "Janubiy okean", "Mariana cho'kmasining chuqurligi taxminan 11 kilometr.", "hard"],
+];

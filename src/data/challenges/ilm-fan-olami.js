@@ -1,0 +1,17 @@
+export default [
+  ["Suvning kimyoviy formulasi qanday?", "H₂O", "CO₂", "O₂", "NaCl", "Suv molekulasi ikki vodorod va bitta kislorod atomidan iborat.", "easy"],
+  ["Normal bosimda suv necha gradusda qaynaydi?", "100 °C", "90 °C", "120 °C", "80 °C", "Bosim pasaysa, qaynash harorati ham pasayadi, shuning uchun tog'da suv tezroq qaynaydi.", "easy"],
+  ["O'simliklar yorug'lik yordamida oziq modda hosil qiladigan jarayon nima deyiladi?", "Fotosintez", "Diffuziya", "Bug'lanish", "Fermentatsiya", "Fotosintezda karbonat angidrid va suvdan glyukoza va kislorod hosil bo'ladi.", "easy"],
+  ["Butun olam tortishish qonunini kim kashf etgan?", "Isaak Nyuton", "Albert Eynshteyn", "Galileo Galiley", "Arximed", "Nyuton bu qonunni 1687-yilda «Matematik asoslar» asarida e'lon qilgan.", "easy"],
+  ["Yer atmosferasida eng ko'p uchraydigan gaz qaysi?", "Azot", "Kislorod", "Karbonat angidrid", "Argon", "Quruq havoning taxminan 78 foizi azotdan iborat.", "medium"],
+  ["Oltinning kimyoviy belgisi qanday?", "Au", "Ag", "Fe", "Go", "Au belgisi lotincha «aurum» so'zidan olingan.", "medium"],
+  ["Katta yoshli odam skeletida odatda nechta suyak bo'ladi?", "206", "186", "226", "300", "Chaqaloqda suyaklar ko'proq bo'lib, o'sish davomida ayrimlari qo'shilib ketadi.", "medium"],
+  ["Penitsillinni kim kashf etgan?", "Aleksandr Fleming", "Lui Paster", "Robert Kox", "Grigoriy Mendel", "Fleming 1928-yilda mog'or bakteriyalarni o'ldirishini payqagan.", "medium"],
+  ["Elektr qarshiligi qaysi birlikda o'lchanadi?", "Om", "Volt", "Amper", "Vatt", "Birlik nemis fizigi Georg Om sharafiga nomlangan.", "medium"],
+  ["Inson tanasidagi eng katta a'zo qaysi?", "Teri", "Jigar", "O'pka", "Miya", "Katta yoshli odam terisining yuzasi taxminan 1,5–2 kvadrat metr.", "medium"],
+  ["Hujayraning «energiya stansiyasi» deb nima ataladi?", "Mitoxondriya", "Yadro", "Ribosoma", "Vakuola", "Mitoxondriyalarda hujayra uchun energiya manbai — ATF hosil bo'ladi.", "medium"],
+  ["Tovush qaysi muhitda tarqala olmaydi?", "Vakuumda", "Suvda", "Havoda", "Po'latda", "Tovush tarqalishi uchun zarrachalar tebranishi kerak, vakuumda esa zarrachalar deyarli yo'q.", "easy"],
+  ["Ikki xil fanda Nobel mukofotini olgan birinchi olim kim?", "Mariya Kyuri", "Albert Eynshteyn", "Nils Bor", "Laynus Poling", "Mariya Kyuri fizika (1903) va kimyo (1911) bo'yicha mukofotlangan.", "hard"],
+  ["Davriy jadvaldagi tartib raqami nimani bildiradi?", "Yadrodagi protonlar sonini", "Neytronlar sonini", "Atom massasini", "Elektron qobiqlar sonini", "Masalan, uglerod yadrosida 6 ta proton bor va uning tartib raqami 6.", "hard"],
+  ["Xona haroratida suyuq holatda bo'ladigan metall qaysi?", "Simob", "Qo'rg'oshin", "Rux", "Alyuminiy", "Simob taxminan −39 °C da qotadi.", "easy"],
+];

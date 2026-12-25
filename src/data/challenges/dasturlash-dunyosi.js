@@ -1,0 +1,17 @@
+export default [
+  ["HTML nima uchun ishlatiladi?", "Veb-sahifa tuzilmasini yaratish uchun", "Ma'lumotlar bazasini boshqarish uchun", "Rasm tahrirlash uchun", "Operatsion tizim o'rnatish uchun", "HTML — veb-sahifaning tuzilmasini belgilovchi til.", "easy"],
+  ["Veb-sahifa dizaynini bezash uchun qaysi til ishlatiladi?", "CSS", "SQL", "Python", "C++", "CSS ranglar, shriftlar va joylashuvni boshqaradi.", "easy"],
+  ["Dasturdagi xato nima deb ataladi?", "Bag (bug)", "Log", "Tag", "Fayl", "Xatolarni topib tuzatish jarayoni «debugging» deyiladi.", "easy"],
+  ["Python tilida ekranga matn chiqarish uchun qaysi funksiya ishlatiladi?", "print()", "echo()", "console.log()", "printf()", "Masalan: print(\"Salom, dunyo!\").", "easy"],
+  ["Python tilini kim yaratgan?", "Gvido van Rossum", "Jeyms Gosling", "Byarne Stroustrup", "Brendan Eyx", "Python'ning birinchi versiyasi 1991-yilda chiqqan.", "medium"],
+  ["Ikkilik sanoq sistemasidagi 1010 soni o'nlikda nechaga teng?", "10", "8", "12", "5", "1×8 + 0×4 + 1×2 + 0×1 = 10.", "medium"],
+  ["Ko'pchilik dasturlash tillarida massiv indeksi nechadan boshlanadi?", "0", "1", "−1", "10", "JavaScript, Python, C va Java tillarida birinchi element indeksi 0 ga teng.", "easy"],
+  ["Ma'lumotlar bazasidan ma'lumot olish uchun SQL'da qaysi buyruq ishlatiladi?", "SELECT", "INSERT", "DELETE", "UPDATE", "Masalan: SELECT * FROM users;", "easy"],
+  ["Git nima?", "Versiyalarni boshqarish tizimi", "Dasturlash tili", "Brauzer", "Matn muharriri", "Git'ni 2005-yilda Linus Torvalds yaratgan.", "medium"],
+  ["Shart bajarilgunicha kodni takrorlaydigan tuzilma nima deyiladi?", "Sikl", "Funksiya", "O'zgaruvchi", "Izoh", "for va while — eng ko'p ishlatiladigan sikllar.", "easy"],
+  ["JavaScript'da `typeof []` ifodasi nimani qaytaradi?", "\"object\"", "\"array\"", "\"list\"", "\"undefined\"", "Massivlar JavaScript'da obyekt hisoblanadi; tekshirish uchun Array.isArray() ishlatiladi.", "hard"],
+  ["O'zini o'zi chaqiradigan funksiya nima deyiladi?", "Rekursiv funksiya", "Anonim funksiya", "Asinxron funksiya", "Statik funksiya", "Rekursiyada to'xtash sharti bo'lishi shart, aks holda stek to'lib ketadi.", "medium"],
+  ["LIFO (oxirgi kirgan — birinchi chiqadi) tamoyilida ishlaydigan tuzilma qaysi?", "Stek", "Navbat", "Daraxt", "Graf", "Navbat (queue) esa FIFO tamoyilida ishlaydi.", "medium"],
+  ["Saralangan massivda ikkilik qidiruvning vaqt murakkabligi qanday?", "O(log n)", "O(n)", "O(n²)", "O(1)", "Har bir qadamda qidiruv sohasi ikki baravar qisqaradi.", "hard"],
+  ["HTTP javobidagi 404 kodi nimani bildiradi?", "Sahifa topilmadi", "So'rov muvaffaqiyatli", "Server ichki xatosi", "Ruxsat berilmagan", "200 — muvaffaqiyat, 500 — server xatosi, 403 — taqiqlangan degani.", "medium"],
+];

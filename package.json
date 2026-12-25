@@ -1,0 +1,41 @@
+{
+  "name": "bilim-battle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint src supabase/seed tests",
+    "seed": "node --env-file-if-exists=.env.local supabase/seed/seed.mjs",
+    "seed:sql": "node supabase/seed/build-sql.mjs",
+    "admin:create": "node --env-file-if-exists=.env.local supabase/seed/create-admin.mjs",
+    "test": "node --test tests/unit/*.test.mjs",
+    "test:game": "node --env-file-if-exists=.env.local tests/integration/multiplayer.mjs"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@google/genai": "^3.12.0",
+    "@hookform/resolvers": "^7.0.26",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.121.0",
+    "canvas-confetti": "^1.9.4",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-hook-form": "^7.94.0",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "tailwindcss": "^4.3.5"
+  }
+}

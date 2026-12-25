@@ -1,0 +1,17 @@
+export default [
+  ["Quruqlikdagi eng katta hayvon qaysi?", "Afrika fili", "Karkidon", "Begemot", "Jirafa", "Erkak Afrika filining vazni 6 tonnadan oshishi mumkin.", "easy"],
+  ["Quruqlikda eng tez yuguradigan hayvon qaysi?", "Gepard", "Sher", "Ot", "Bo'ri", "Gepard qisqa masofada soatiga taxminan 100 km tezlikka erisha oladi.", "easy"],
+  ["Dunyodagi eng katta hayvon qaysi?", "Ko'k kit", "Afrika fili", "Kit akulasi", "Kashalot", "Ko'k kitning uzunligi 30 metrga yaqinlashadi.", "easy"],
+  ["Eng baland bo'yli hayvon qaysi?", "Jirafa", "Fil", "Tuya", "Tuyaqush", "Jirafaning bo'yi 5,5 metrgacha yetadi.", "easy"],
+  ["O'rgimchakning nechta oyog'i bor?", "8", "6", "10", "12", "O'rgimchaklar hasharot emas, ular o'rgimchaksimonlar sinfiga kiradi.", "easy"],
+  ["Qaysi sutemizuvchi haqiqiy parvoz qila oladi?", "Ko'rshapalak", "Uchar olmaxon", "Pingvin", "Lemur", "Uchar olmaxon faqat sirg'alib uchadi, ko'rshapalak esa qanot qoqadi.", "medium"],
+  ["Sakkizoyoqning nechta yuragi bor?", "3", "1", "2", "8", "Ikki yurak jabralarga, bittasi butun tanaga qon haydaydi.", "medium"],
+  ["Pandaning asosiy ozuqasi nima?", "Bambuk", "Baliq", "Asal", "Evkalipt", "Katta panda kuniga 12 kilogrammdan ortiq bambuk yeyishi mumkin.", "easy"],
+  ["Pingvinlar tabiatda asosan qaysi yarimsharda yashaydi?", "Janubiy yarimsharda", "Shimoliy yarimsharda", "Faqat Arktikada", "Faqat Yevropada", "Arktikada pingvinlar yashamaydi, ularni Antarktida va janubiy qirg'oqlarda uchratish mumkin.", "medium"],
+  ["Kenguru qaysi qit'aning ramzi hisoblanadi?", "Avstraliya", "Afrika", "Janubiy Amerika", "Osiyo", "Kenguru tasviri Avstraliya gerbida ham bor.", "easy"],
+  ["Qaysi hayvon rangini o'zgartirishi bilan mashhur?", "Xameleon", "Toshbaqa", "Timsoh", "Iguana", "Xameleon rangini muloqot va tana haroratini boshqarish uchun o'zgartiradi.", "easy"],
+  ["Tuxum qo'yadigan sutemizuvchi qaysi?", "O'rdakburun", "Delfin", "Koala", "Ko'rshapalak", "O'rdakburun va yexidnalar tuxum qo'yadigan sutemizuvchilardir.", "medium"],
+  ["Tuyaning o'rkachida asosan nima saqlanadi?", "Yog'", "Suv", "Havo", "Qon", "O'rkachdagi yog' ozuqa yetishmaganda energiya manbai bo'lib xizmat qiladi.", "medium"],
+  ["Orqaga ucha oladigan qush qaysi?", "Kolibri", "Burgut", "Qaldirg'och", "Boyqush", "Kolibri qanotlarini sakkiz raqamiga o'xshash harakatlantiradi.", "hard"],
+  ["Delfinlar qaysi sinfga kiradi?", "Sutemizuvchilar", "Baliqlar", "Amfibiyalar", "Sudralib yuruvchilar", "Delfinlar o'pka bilan nafas oladi va bolasini sut bilan boqadi.", "medium"],
+];

@@ -1,0 +1,17 @@
+export default [
+  ["Futbolda bir jamoadan maydonga nechta o'yinchi tushadi?", "11", "10", "9", "12", "Darvozabon bilan birga 11 nafar o'yinchi maydonga tushadi.", "easy"],
+  ["Futbol o'yinining asosiy vaqti necha daqiqa davom etadi?", "90", "80", "100", "60", "O'yin 45 daqiqadan iborat ikki bo'limdan tashkil topgan.", "easy"],
+  ["2022-yilgi Jahon chempionati g'olibi qaysi terma jamoa?", "Argentina", "Fransiya", "Braziliya", "Xorvatiya", "Argentina finalda Fransiyani penaltilar seriyasida yenggan.", "easy"],
+  ["Erkaklar o'rtasida Jahon chempionatini eng ko'p, 5 marta yutgan terma jamoa qaysi?", "Braziliya", "Germaniya", "Italiya", "Argentina", "Braziliya 1958, 1962, 1970, 1994 va 2002-yillarda chempion bo'lgan.", "easy"],
+  ["Birinchi futbol Jahon chempionati qayerda o'tkazilgan?", "Urugvay", "Braziliya", "Italiya", "Angliya", "1930-yilgi birinchi mundialda mezbon Urugvay g'olib chiqqan.", "medium"],
+  ["Penalti nuqtasi darvoza chizig'idan necha metr uzoqlikda?", "11 metr", "9 metr", "12 metr", "16 metr", "Penalti 11 metrlik nuqtadan amalga oshiriladi.", "easy"],
+  ["Bir o'yinchining bir o'yinda uchta gol urishi nima deyiladi?", "Xet-trik", "Dubl", "Poker", "Ofsayd", "Ikkita gol — dubl, uchta gol — xet-trik deb ataladi.", "easy"],
+  ["Santyago Bernabeu stadioni qaysi klubning uy maydoni?", "Real Madrid", "Barselona", "Atletiko Madrid", "Sevilya", "Stadion klubning sobiq prezidenti Santyago Bernabeu nomi bilan ataladi.", "easy"],
+  ["«Qizil shaytonlar» laqabi bilan mashhur Angliya klubi qaysi?", "Manchester Yunayted", "Liverpul", "Arsenal", "Chelsi", "Bu laqab Manchester Yunayted gerbidagi shayton tasvirida ham aks etgan.", "medium"],
+  ["UEFA Chempionlar ligasini eng ko'p yutgan klub qaysi?", "Real Madrid", "Milan", "Bavariya", "Liverpul", "Real Madrid 2024-yilda o'zining 15-kubogini qo'lga kiritgan.", "medium"],
+  ["O'zbekiston erkaklar terma jamoasi ilk bor qaysi Jahon chempionatiga yo'llanma olgan?", "2026-yil", "2018-yil", "2022-yil", "2014-yil", "O'zbekiston 2025-yil iyunda 2026-yilgi mundialga yo'llanmani qo'lga kiritgan.", "medium"],
+  ["Toshkentning «Paxtakor» klubi qaysi rangli liboslar bilan mashhur?", "Sariq-ko'k", "Qizil-qora", "Yashil-oq", "Qora-oq", "Paxtakorning an'anaviy ranglari — sariq va ko'k.", "medium"],
+  ["Jahon chempionatlari tarixida 1958-yilda 17 yoshida gol urgan braziliyalik afsona kim?", "Pele", "Garrincha", "Ronaldo", "Ziko", "Pele o'sha turnirda jahon chempioni ham bo'lgan.", "medium"],
+  ["1958-yilgi Jahon chempionatida 13 ta gol urgan futbolchi kim?", "Jyust Fonten", "Gerd Myuller", "Miroslav Kloze", "Pele", "Fransiyalik hujumchi Jyust Fonten bu natijaga atigi 6 ta o'yinda erishgan.", "hard"],
+  ["1986-yilgi mundialda Angliyaga «Xudoning qo'li» golini kim urgan?", "Diego Maradona", "Mishel Platini", "Mario Kempes", "Zinedin Zidan", "Maradona o'sha o'yinda «asr goli»ni ham urgan.", "medium"],
+];

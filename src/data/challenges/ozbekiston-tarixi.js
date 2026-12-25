@@ -1,0 +1,17 @@
+export default [
+  ["O'zbekiston davlat mustaqilligi qachon e'lon qilingan?", "1991-yil 31-avgust", "1990-yil 20-iyun", "1992-yil 8-dekabr", "1989-yil 21-oktabr", "Mustaqillik 1991-yil 31-avgustda e'lon qilingan, 1-sentabr esa Mustaqillik kuni deb belgilangan.", "easy"],
+  ["Amir Temur davlatining poytaxti qaysi shahar bo'lgan?", "Samarqand", "Buxoro", "Xiva", "Toshkent", "Amir Temur Samarqandni saltanat poytaxtiga aylantirgan.", "easy"],
+  ["Mirzo Ulug'bek o'z rasadxonasini qaysi shaharda qurdirgan?", "Samarqand", "Buxoro", "Hirot", "Toshkent", "Ulug'bek rasadxonasi XV asrda Samarqand yaqinida qurilgan.", "easy"],
+  ["Amir Temur qaysi yilda tug'ilgan?", "1336-yil", "1370-yil", "1405-yil", "1299-yil", "Amir Temur 1336-yilda Kesh (hozirgi Shahrisabz) yaqinida tug'ilgan.", "medium"],
+  ["O'zbekiston Respublikasi Konstitutsiyasi birinchi marta qachon qabul qilingan?", "1992-yil 8-dekabr", "1991-yil 1-sentabr", "1993-yil 2-sentabr", "1994-yil 1-iyul", "8-dekabr O'zbekistonda Konstitutsiya kuni sifatida nishonlanadi.", "medium"],
+  ["Milliy valyuta — so'm qaysi yilda muomalaga kiritilgan?", "1994-yil", "1991-yil", "1996-yil", "2000-yil", "Milliy valyuta so'm 1994-yil 1-iyuldan muomalaga kiritilgan.", "medium"],
+  ["Zahiriddin Muhammad Bobur qaysi shaharda tug'ilgan?", "Andijon", "Namangan", "Samarqand", "Qo'qon", "Bobur 1483-yilda Andijonda tug'ilgan.", "easy"],
+  ["Bobur Hindistonda qaysi sulolaga asos solgan?", "Boburiylar", "Shayboniylar", "Somoniylar", "Ashtarxoniylar", "1526-yilgi Panipat jangidan so'ng Boburiylar davlati tashkil topgan.", "easy"],
+  ["Xorazmshohlar davlatining mo'g'ullarga qarshi kurashgan so'nggi hukmdori kim?", "Jaloliddin Manguberdi", "Alouddin Muhammad", "Najmiddin Kubro", "Temur Malik", "Jaloliddin Manguberdi 1231-yilgacha mo'g'ullarga qarshi kurash olib borgan.", "medium"],
+  ["«Al-jabr» fani asoschisi hisoblangan xorazmlik olim kim?", "Muhammad al-Xorazmiy", "Abu Rayhon Beruniy", "Ahmad al-Farg'oniy", "Abu Nasr Forobiy", "«Algebra» so'zi al-Xorazmiy asari nomidan kelib chiqqan.", "easy"],
+  ["«Tib qonunlari» asarining muallifi kim?", "Abu Ali ibn Sino", "Abu Rayhon Beruniy", "Imom al-Buxoriy", "Mirzo Ulug'bek", "Ibn Sinoning bu asari Yevropa universitetlarida asrlar davomida o'qitilgan.", "easy"],
+  ["Ismoil Somoniy davrida Somoniylar davlatining poytaxti qaysi shahar bo'lgan?", "Buxoro", "Samarqand", "Urganch", "Termiz", "Ismoil Somoniy Buxoroni davlat poytaxti va yirik ilm-fan markaziga aylantirgan.", "hard"],
+  ["Yunon-Baqtriya podsholigi parchalangach, o'lka hududida qaysi yirik imperiya shakllangan?", "Kushon imperiyasi", "Usmonli imperiyasi", "Rim imperiyasi", "Vizantiya", "Kushon imperiyasi milodiy I–III asrlarda ravnaq topgan, Kanishka uning mashhur hukmdori bo'lgan.", "hard"],
+  ["Shayboniylar sulolasiga Movarounnahrda kim asos solgan?", "Muhammad Shayboniyxon", "Abdullaxon II", "Ubaydullaxon", "Boqi Muhammad", "Muhammad Shayboniyxon XVI asr boshida temuriylardan Movarounnahrni egallagan.", "hard"],
+  ["Toshkentda kuchli zilzila qaysi yilda sodir bo'lgan?", "1966-yil", "1956-yil", "1976-yil", "1948-yil", "1966-yil 26-aprelda sodir bo'lgan zilziladan so'ng shahar qayta qurilgan.", "medium"],
+];

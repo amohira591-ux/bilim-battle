@@ -1,0 +1,17 @@
+export default [
+  ["Quyosh tizimidagi eng katta sayyora qaysi?", "Yupiter", "Saturn", "Neptun", "Yer", "Yupiterning massasi qolgan barcha sayyoralar massasi yig'indisidan ham katta.", "easy"],
+  ["Quyoshga eng yaqin sayyora qaysi?", "Merkuriy", "Venera", "Mars", "Yer", "Merkuriy Quyoshdan o'rtacha 58 million km uzoqlikda joylashgan.", "easy"],
+  ["Qaysi sayyora «Qizil sayyora» deb ataladi?", "Mars", "Venera", "Yupiter", "Uran", "Mars yuzasidagi temir oksidi unga qizg'ish rang beradi.", "easy"],
+  ["Yerning tabiiy yo'ldoshi qaysi?", "Oy", "Titan", "Fobos", "Yevropa", "Oy Yerning yagona doimiy tabiiy yo'ldoshidir.", "easy"],
+  ["Koinotga uchgan birinchi inson kim?", "Yuriy Gagarin", "Nil Armstrong", "Aleksey Leonov", "Jon Glenn", "Yuriy Gagarin 1961-yil 12-aprelda «Vostok-1» kemasida Yer orbitasiga chiqqan.", "easy"],
+  ["Inson Oyga birinchi marta qaysi yilda qadam qo'ygan?", "1969-yil", "1961-yil", "1972-yil", "1957-yil", "«Apollon-11» ekipaji 1969-yil iyulda Oyga qo'ngan.", "medium"],
+  ["Bizning galaktikamiz qanday nomlanadi?", "Somon yo'li", "Andromeda", "Uchburchak", "Sombrero", "Quyosh tizimi Somon yo'li galaktikasida joylashgan.", "easy"],
+  ["Quyosh asosan qaysi ikki elementdan tashkil topgan?", "Vodorod va geliy", "Kislorod va azot", "Temir va nikel", "Uglerod va kislorod", "Quyosh massasining taxminan 98 foizini vodorod va geliy tashkil etadi.", "medium"],
+  ["Quyosh tizimidagi eng issiq sayyora qaysi?", "Venera", "Merkuriy", "Mars", "Yupiter", "Zich karbonat angidridli atmosfera issiqlikni ushlab qoladi: Venera yuzasida harorat taxminan 465 °C.", "medium"],
+  ["Yorug'lik Quyoshdan Yergacha taxminan qancha vaqtda yetib keladi?", "8 daqiqa", "8 soniya", "1 soat", "24 soat", "Yorug'lik 150 million km masofani taxminan 8 daqiqa 20 soniyada bosib o'tadi.", "medium"],
+  ["1957-yilda uchirilgan birinchi sun'iy yo'ldosh qanday nomlangan?", "Sputnik-1", "Explorer-1", "Vostok-1", "Voyager-1", "«Sputnik-1» 1957-yil 4-oktabrda orbitaga chiqarilgan.", "medium"],
+  ["Quyosh tizimidagi eng baland vulqon — Olimp tog'i qaysi sayyorada?", "Mars", "Venera", "Yer", "Merkuriy", "Marsdagi Olimp tog'ining balandligi taxminan 22 km.", "medium"],
+  ["Yorug'lik yili nimani o'lchaydi?", "Masofani", "Vaqtni", "Tezlikni", "Yorqinlikni", "Yorug'lik yili — yorug'likning bir yilda bosib o'tadigan masofasi, taxminan 9,46 trillion km.", "hard"],
+  ["Quyoshdan keyin Yerga eng yaqin yulduz qaysi?", "Proksima Sentavr", "Sirius", "Vega", "Betelgeyze", "Proksima Sentavrgacha masofa taxminan 4,24 yorug'lik yili.", "hard"],
+  ["Titan qaysi sayyoraning yo'ldoshi?", "Saturn", "Yupiter", "Neptun", "Uran", "Titan — Saturnning eng katta yo'ldoshi va zich atmosferaga ega.", "hard"],
+];

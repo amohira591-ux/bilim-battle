@@ -1,0 +1,17 @@
+export default [
+  ["12 × 12 nechaga teng?", "144", "124", "132", "156", "12 × 12 = 12 × 10 + 12 × 2 = 144.", "easy"],
+  ["Uchburchak ichki burchaklari yig'indisi necha gradus?", "180°", "90°", "270°", "360°", "Tekislikdagi har qanday uchburchakda bu yig'indi 180 gradusga teng.", "easy"],
+  ["200 ning 15 foizi nechaga teng?", "30", "15", "25", "35", "200 × 0,15 = 30.", "easy"],
+  ["Eng kichik tub son qaysi?", "2", "1", "3", "0", "2 — eng kichik va yagona juft tub son. 1 tub son hisoblanmaydi.", "medium"],
+  ["√169 nechaga teng?", "13", "12", "14", "17", "13 × 13 = 169.", "easy"],
+  ["5! (5 faktorial) nechaga teng?", "120", "25", "60", "100", "5! = 5 × 4 × 3 × 2 × 1 = 120.", "medium"],
+  ["3x + 7 = 22 tenglamada x nechaga teng?", "5", "3", "4", "6", "3x = 15, demak x = 5.", "easy"],
+  ["2 ning 10-darajasi nechaga teng?", "1024", "512", "1000", "2048", "2¹⁰ = 1024.", "medium"],
+  ["Katetlari 3 va 4 bo'lgan to'g'ri burchakli uchburchak gipotenuzasi nechaga teng?", "5", "6", "7", "12", "Pifagor teoremasi: 3² + 4² = 25, √25 = 5.", "medium"],
+  ["Tomoni 6 sm bo'lgan kvadrat yuzi necha kvadrat santimetr?", "36", "24", "12", "30", "Kvadrat yuzi tomonning kvadratiga teng: 6 × 6 = 36.", "easy"],
+  ["7 + 3 × 4 ifoda qiymati nechaga teng?", "19", "40", "33", "14", "Avval ko'paytirish bajariladi: 3 × 4 = 12, so'ng 7 + 12 = 19.", "easy"],
+  ["1 dan 100 gacha bo'lgan natural sonlar yig'indisi nechaga teng?", "5050", "5000", "4950", "10100", "Formula: n(n + 1) / 2 = 100 × 101 / 2 = 5050.", "hard"],
+  ["Aylana uzunligi qaysi formula bilan hisoblanadi?", "2πr", "πr²", "4πr²", "πr", "πr² esa doira yuzini hisoblash formulasidir.", "medium"],
+  ["Ketma-ketlikni davom ettiring: 1, 1, 2, 3, 5, 8, …", "13", "11", "12", "15", "Fibonachchi ketma-ketligida har bir son oldingi ikkitasining yig'indisiga teng: 5 + 8 = 13.", "medium"],
+  ["log₂ 64 nechaga teng?", "6", "5", "8", "32", "2⁶ = 64, shuning uchun log₂ 64 = 6.", "hard"],
+];

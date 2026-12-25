@@ -1,0 +1,91 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg: #f8f9ff;
+  --surface: #ffffff;
+  --surface-2: #eef0ff;
+  --ink: #16103a;
+  --muted: #5c5680;
+  --line: #dfe2f6;
+  --brand-text: #5533ea;
+  --good: #0f7a45;
+  --bad: #c2183f;
+  --shadow: 40 24 120;
+  color-scheme: light;
+}
+.dark {
+  --bg: #0e0a24;
+  --surface: #1a1438;
+  --surface-2: #261e4f;
+  --ink: #f4f2ff;
+  --muted: #b0a9d6;
+  --line: #342b66;
+  --brand-text: #b3a2ff;
+  --good: #4ade80;
+  --bad: #ff8ba3;
+  --shadow: 0 0 0;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-brand-text: var(--brand-text);
+  --color-good: var(--good);
+  --color-bad: var(--bad);
+  --font-sans: var(--font-onest), system-ui, sans-serif;
+  --font-display: var(--font-unbounded), var(--font-onest), sans-serif;
+  --shadow-soft: 0 2px 4px rgb(var(--shadow) / 0.04), 0 12px 32px -12px rgb(var(--shadow) / 0.18);
+  --shadow-lift: 0 4px 8px rgb(var(--shadow) / 0.06), 0 28px 48px -16px rgb(var(--shadow) / 0.28);
+}
+@theme {
+  --color-brand: #6c4aff;
+  --color-brand-deep: #4c2fd0;
+  --color-sky: #38bdf8;
+  --color-sun: #ffd43b;
+  --color-sun-deep: #d9a800;
+  --color-arena: #1b0f4d;
+  --color-arena-2: #2c1a78;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
+  button, [role='button'], select, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid #38bdf8; outline-offset: 3px; }
+  dialog { color: inherit; }
+}
+
+/* Jang maydoni foni: o'yin ekranlari va bosh sahifa qahramoni uchun */
+@utility bg-arena {
+  background:
+    radial-gradient(60rem 34rem at 12% -10%, #6c4aff 0%, transparent 62%),
+    radial-gradient(46rem 30rem at 105% 110%, #1477b8 0%, transparent 60%),
+    linear-gradient(160deg, #2c1a78, #1b0f4d);
+}
+
+/* Bosiladigan tugma: pastki qirrasi bor, bosilganda cho'kadi */
+@utility press {
+  box-shadow: 0 var(--edge-size, 5px) 0 var(--edge);
+  transition: transform 90ms ease, box-shadow 90ms ease, filter 150ms ease, background-color 150ms ease;
+  &:hover:not(:disabled) { filter: brightness(1.05); }
+  &:active:not(:disabled) { transform: translateY(calc(var(--edge-size, 5px) - 1px)); box-shadow: 0 1px 0 var(--edge); }
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+}
